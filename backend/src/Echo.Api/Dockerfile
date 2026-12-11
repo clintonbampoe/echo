@@ -1,5 +1,5 @@
 
-FROM mcr.microsoft.com/dotnet/sdk:11.0.0 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS restore
 WORKDIR /build
 
 COPY backend/Echo.slnx .
@@ -28,7 +28,7 @@ RUN dotnet publish src/Echo.Api/Echo.Api.csproj \
     --no-restore \
     -o /app/publish
 
-FROM mcr.microsoft.com/dotnet/aspnet:11.0.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 
 # Curl is installed on runtime image to enable health checks
