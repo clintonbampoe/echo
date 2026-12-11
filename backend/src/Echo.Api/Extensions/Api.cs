@@ -1,6 +1,5 @@
 using Asp.Versioning;
 using Echo.Shared.Options.Api;
-using Microsoft.Extensions.Options;
 
 namespace Echo.Api.Extensions;
 
@@ -22,7 +21,6 @@ public static class Api
         services
             .AddApiVersioning(options =>
             {
-                options.DefaultApiVersion = new ApiVersion(1, 0);
                 options.AssumeDefaultVersionWhenUnspecified = true;
                 options.ReportApiVersions = true;
                 options.ApiVersionReader = new UrlSegmentApiVersionReader();

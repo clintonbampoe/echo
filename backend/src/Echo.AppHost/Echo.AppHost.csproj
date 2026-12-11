@@ -8,6 +8,7 @@
     <UserSecretsId>1614bb0d-7ff5-439c-bd22-8ac6ffd57934</UserSecretsId>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" />
     <PackageReference Include="Aspire.Hosting.PostgreSQL" />
   </ItemGroup>
   <ItemGroup>

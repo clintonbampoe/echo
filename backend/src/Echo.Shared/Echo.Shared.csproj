@@ -15,6 +15,7 @@
 
   <ItemGroup>
     <PackageReference Include="Asp.Versioning.Mvc" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
     <PackageReference Include="Sodium.Core" />
     <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
     <PackageReference Include="Resend" />
