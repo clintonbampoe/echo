@@ -48,6 +48,7 @@ key script runs it) and a bash shell (on Windows, Git Bash or WSL).
 ```bash
 git clone https://github.com/clintonbampoe/echo.git && cd echo
 cp .env.example .env
+
 # edit .env: MailClient__Address and Resend__ApiKey (ask a maintainer)
 bash backend/tools/jwt-key-setup/SetupJwtKeys.sh env
 bash backend/tools/invitation-key-setup/SetupInvitationKey.sh env
