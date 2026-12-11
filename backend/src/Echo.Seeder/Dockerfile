@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:11.0.100 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0.0 AS restore
 WORKDIR /app
 
 COPY backend/Echo.slnx .
