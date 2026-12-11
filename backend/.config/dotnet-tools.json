@@ -3,25 +3,20 @@
   "isRoot": true,
   "tools": {
     "dotnet-ef": {
-      "version": "10.0.14",
-      "commands": [
-        "dotnet-ef"
-      ],
+      "version": "11.0.1",
+      "commands": ["dotnet-ef"],
       "rollForward": false
     },
     "csharpier": {
-      "version": "1.4.0",
-      "commands": [
-        "csharpier"
-      ],
+      "version": "1.4.2",
+      "commands": ["csharpier"],
       "rollForward": false
     },
     "slopwatch.cmd": {
       "version": "0.5.0",
-      "commands": [
-        "slopwatch"
-      ],
+      "commands": ["slopwatch"],
       "rollForward": false
     }
   }
 }
+

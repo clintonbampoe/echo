@@ -1,10 +1,6 @@
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS restore
 WORKDIR /build
-
-# ReadyToRun compiles the app to native code ahead of time, so a fresh
-# container does not spend its first minute compiling the code that serves
-# requests.
 
 COPY backend/Echo.slnx .
 COPY ./global.json .
@@ -32,7 +28,7 @@ RUN dotnet publish src/Echo.Api/Echo.Api.csproj \
     --no-restore \
     -o /app/publish
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 
 # Curl is installed on runtime image to enable health checks
