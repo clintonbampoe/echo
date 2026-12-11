@@ -1,16 +1,15 @@
 {
-    "recommendations" : [
-        "ms-dotnettools.csdevkit",
-        "ms-dotnettols.csharp",
-        "ms-dotnettools.vscode-dotnet-runtime",
-        "editorconfig.editorconfig",
-        "davidanson.vscode-markdownlint",
-        "dbdiagram.dbdiagram-vscode",
-        "ms-vsliveshare.vsliveshare",
-        "esbenp.prettier-vscode",
-        "dbaeumer.vscode-eslint",
-        "ms-vscode.vscode-typescript-next",
-        "pmneo.tsimporter",
-        "dsznajder.es7-react-js-snippets"
-    ]
+  "recommendations": [
+    "jetbrains.resharper-code",
+    "ms-dotnettols.csharp",
+    "ms-dotnettools.vscode-dotnet-runtime",
+    "editorconfig.editorconfig",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-vscode.vscode-typescript-next",
+    "pmneo.tsimporter",
+    "dsznajder.es7-react-js-snippets",
+    "docker.docker",
+    "microsoft-aspire.aspire-vscode"
+  ]
 }
