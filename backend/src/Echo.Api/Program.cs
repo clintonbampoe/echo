@@ -1,7 +1,7 @@
 using Asp.Versioning;
 using Echo.Api.Extensions;
-using Echo.Application.Caching;
 using Echo.Application;
+using Echo.Application.Caching;
 using Echo.Auth;
 using Echo.Data;
 using Echo.ServiceDefaults;
@@ -62,7 +62,7 @@ if (app.Environment.IsDevelopment())
 {
     app.UseSwaggerUi();
     app.UseScalarUi();
-    app.MapOpenApi().AllowAnonymous();
+    app.MapOpenApi().WithDocumentPerVersion().AllowAnonymous();
 }
 
 app.MapHealthEndpoints();

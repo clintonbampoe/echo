@@ -46,13 +46,14 @@ public static class Configuration
         var provider = app.Services.GetRequiredService<IApiVersionDescriptionProvider>();
 
         app.UseSwagger();
+        app.DescribeApiVersions();
         app.UseSwaggerUI(options =>
         {
-            foreach (var description in provider.ApiVersionDescriptions)
+            foreach (var desc in app.DescribeApiVersions())
             {
                 options.SwaggerEndpoint(
-                    $"/swagger/{description.GroupName}/swagger.json",
-                    description.GroupName.ToUpperInvariant()
+                    $"/swagger/{desc.GroupName}/swagger.json",
+                    desc.GroupName.ToUpperInvariant()
                 );
             }
         });
