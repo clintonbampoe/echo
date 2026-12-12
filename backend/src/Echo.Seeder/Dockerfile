@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/sdk:11.0.100 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS restore
 WORKDIR /app
 
 COPY backend/Echo.slnx .
@@ -16,7 +16,7 @@ COPY backend/ .
 
 RUN dotnet publish src/Echo.Seeder/Echo.Seeder.csproj --no-restore -c Release -o /app/publish
 
-FROM mcr.microsoft.com/dotnet/aspnet:11.0.100 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS final
 WORKDIR /app
 COPY --from=build /app/publish .
 ENTRYPOINT ["dotnet", "Echo.Seeder.dll"]
