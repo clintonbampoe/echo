@@ -4,19 +4,24 @@
   "tools": {
     "dotnet-ef": {
       "version": "11.0.1",
-      "commands": ["dotnet-ef"],
+      "commands": [
+        "dotnet-ef"
+      ],
       "rollForward": false
     },
     "csharpier": {
-      "version": "1.4.2",
-      "commands": ["csharpier"],
+      "version": "1.4.3",
+      "commands": [
+        "csharpier"
+      ],
       "rollForward": false
     },
     "slopwatch.cmd": {
       "version": "0.5.0",
-      "commands": ["slopwatch"],
+      "commands": [
+        "slopwatch"
+      ],
       "rollForward": false
     }
   }
 }
-
